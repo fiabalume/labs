@@ -1,0 +1,182 @@
+[
+  {
+    "repo": "before-you-send-v2",
+    "title": "Before You Send 2.0",
+    "category": "tools",
+    "theme": "Safety before action",
+    "description": "A local-first safety brake for draft emails, sharing, contest submissions, and claims.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/before-you-send-v2",
+    "demo": null
+  },
+  {
+    "repo": "vault-sprite",
+    "title": "VaultSprite",
+    "category": "agents",
+    "theme": "Document trust",
+    "description": "A two-environment paperwork assistant that checks extracted fields against original document evidence.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/vault-sprite",
+    "demo": null
+  },
+  {
+    "repo": "nightshift-watchtower",
+    "title": "NightShift Watchtower",
+    "category": "tools",
+    "theme": "Developer tooling",
+    "description": "Overnight repository inspection, reproducible checks, and a morning report of maintenance work.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/nightshift-watchtower",
+    "demo": null
+  },
+  {
+    "repo": "tripmesh-agentic-web",
+    "title": "TripMesh Agentic Web",
+    "category": "agents",
+    "theme": "Federated agents",
+    "description": "A browser-based exploration of consent-gated travel planning across separate sample agent networks.",
+    "note": "Prototype · interoperability review ongoing",
+    "source": "https://github.com/dividendforensics/tripmesh-agentic-web",
+    "demo": "https://dividendforensics.github.io/tripmesh-agentic-web/"
+  },
+  {
+    "repo": "decision-receipts-jira",
+    "title": "Decision Receipts",
+    "category": "tools",
+    "theme": "Team decisions",
+    "description": "A Jira and Rovo experiment for documenting decisions, evidence, counterarguments, and revisit triggers.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/decision-receipts-jira",
+    "demo": null
+  },
+  {
+    "repo": "mirra-on-nebius",
+    "title": "MIRRA on Nebius",
+    "category": "agents",
+    "theme": "Evidence & uncertainty",
+    "description": "An experiment in turning claims into structured receipts with supporting evidence and counter-evidence.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/mirra-on-nebius",
+    "demo": "https://dividendforensics.github.io/mirra-on-nebius/"
+  },
+  {
+    "repo": "two-am-store-last-customer",
+    "title": "The 2 AM Store: Last Customer",
+    "category": "games",
+    "theme": "Arcade · narrative",
+    "description": "A 60-second memory-and-speed game set in a shop that trades memories rather than cash.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/two-am-store-last-customer",
+    "demo": "https://dividendforensics.github.io/two-am-store-last-customer/"
+  },
+  {
+    "repo": "midnight-barista-dohyun",
+    "title": "Midnight Barista Dohyun",
+    "category": "games",
+    "theme": "Voice-first character",
+    "description": "A late-night conversational NPC built around a jazz café and voice interruption experiments.",
+    "note": "Experimental project",
+    "source": "https://github.com/dividendforensics/midnight-barista-dohyun",
+    "demo": null
+  },
+  {
+    "repo": "before-you-send",
+    "title": "Before You Send",
+    "category": "tools",
+    "theme": "Original prototype",
+    "description": "The original claim-checking prototype: break down AI answers, inspect risky statements, and compare sources.",
+    "note": "Earlier version",
+    "source": "https://github.com/dividendforensics/before-you-send",
+    "demo": null
+  },
+  {
+    "repo": "pactpi-network",
+    "title": "PactPi",
+    "category": "payments",
+    "theme": "Group accounting",
+    "description": "A prototype exploring exact bill splitting, milestone receipts and dispute-aware coordination.",
+    "note": "Payment prototype · not a financial service",
+    "source": "https://github.com/dividendforensics/pactpi-network",
+    "demo": "https://dividendforensics.github.io/pactpi-network/"
+  },
+  {
+    "repo": "tripmesh-pi",
+    "title": "TripMesh Pi",
+    "category": "payments",
+    "theme": "Private trip planning",
+    "description": "A Pi ecosystem prototype for itinerary coordination, private preferences and consent checkout.",
+    "note": "Payment prototype · not a financial service",
+    "source": "https://github.com/dividendforensics/tripmesh-pi",
+    "demo": "https://dividendforensics.github.io/tripmesh-pi/"
+  },
+  {
+    "repo": "pulsevow-pi",
+    "title": "PulseVow Pi",
+    "category": "payments",
+    "theme": "Habit groups",
+    "description": "An experimental group habit journey with transparent participation and reward accounting.",
+    "note": "Payment prototype · not a financial service",
+    "source": "https://github.com/dividendforensics/pulsevow-pi",
+    "demo": "https://dividendforensics.github.io/pulsevow-pi/"
+  },
+  {
+    "repo": "tripmesh-pay",
+    "title": "TripMesh Pay",
+    "category": "payments",
+    "theme": "Stellar testnet",
+    "description": "A testnet experiment for consent-gated agent payment proposals and spending limits.",
+    "note": "Testnet prototype",
+    "source": "https://github.com/dividendforensics/tripmesh-pay",
+    "demo": "https://dividendforensics.github.io/tripmesh-pay/"
+  },
+  {
+    "repo": "shieldvault-bnb",
+    "title": "ShieldVault BNB",
+    "category": "payments",
+    "theme": "Privacy experiments",
+    "description": "A BNB-chain hackathon research prototype investigating private payment and receipt verification.",
+    "note": "Blockchain prototype",
+    "source": "https://github.com/dividendforensics/shieldvault-bnb",
+    "demo": "https://dividendforensics.github.io/shieldvault-bnb/"
+  },
+  {
+    "repo": "cloakintent-bnb",
+    "title": "CloakIntent BNB",
+    "category": "payments",
+    "theme": "Intents & policy",
+    "description": "A prototype experimenting with policy checks and cross-chain intent privacy.",
+    "note": "Blockchain prototype",
+    "source": "https://github.com/dividendforensics/cloakintent-bnb",
+    "demo": "https://dividendforensics.github.io/cloakintent-bnb/"
+  },
+  {
+    "repo": "prooftensor-bittensor",
+    "title": "ProofTensor",
+    "category": "research",
+    "theme": "Reproducible replay",
+    "description": "A CLI and web inspector for inspecting historical Bittensor epoch calculations and comparing what-if scenarios.",
+    "note": "Research prototype",
+    "source": "https://github.com/dividendforensics/prooftensor-bittensor",
+    "demo": "https://dividendforensics.github.io/prooftensor-bittensor/"
+  },
+  {
+    "repo": "vqcc-invsqrt-studio",
+    "title": "VQCC invsqrt Studio",
+    "category": "research",
+    "theme": "Quantum compilation",
+    "description": "A dashboard and experiment pack for exploring verifiable quantum circuit compilation.",
+    "note": "Research prototype",
+    "source": "https://github.com/dividendforensics/vqcc-invsqrt-studio",
+    "demo": "https://dividendforensics.github.io/vqcc-invsqrt-studio/"
+  },
+  {
+    "repo": "santa-2026-elf-calculator",
+    "title": "Elf Calculator",
+    "category": "research",
+    "theme": "Arithmetic optimization",
+    "description": "A strict verifier and multi-strategy solver for an arithmetic-program optimization challenge.",
+    "note": "Research prototype",
+    "source": "https://github.com/dividendforensics/santa-2026-elf-calculator",
+    "demo": null
+  }
+]
